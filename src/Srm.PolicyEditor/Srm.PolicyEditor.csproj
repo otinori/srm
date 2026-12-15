@@ -26,8 +26,8 @@
          期待する10.0.9版が反映されずFileNotFoundExceptionを起こしていた。
          他3プロジェクトと同一バージョンを明示することで、publish順序に関わらず
          全プロジェクトが同じDLLを持つことを保証する。 -->
-    <PackageReference Include="System.Text.Json" Version="10.0.9" />
-    <PackageReference Include="System.IO.Pipelines" Version="10.0.9" />
+    <PackageReference Include="System.Text.Json" Version="10.0.16" />
+    <PackageReference Include="System.IO.Pipelines" Version="10.0.16" />
   </ItemGroup>
 
 </Project>

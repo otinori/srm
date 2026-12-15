@@ -17,8 +17,8 @@
          明示的に揃えないと、後から publish されたアプリのDLLが先発アプリの
          deps.jsonが期待するバージョンを上書きしFileNotFoundExceptionを起こす
          （実機で再現確認済み。srm.exe単体publishでは発生しない）。 -->
-    <PackageReference Include="System.Text.Json" Version="10.0.9" />
-    <PackageReference Include="System.IO.Pipelines" Version="10.0.9" />
+    <PackageReference Include="System.Text.Json" Version="10.0.16" />
+    <PackageReference Include="System.IO.Pipelines" Version="10.0.16" />
   </ItemGroup>
   <ItemGroup>
     <InternalsVisibleTo Include="Srm.Runtime.Tests" />
