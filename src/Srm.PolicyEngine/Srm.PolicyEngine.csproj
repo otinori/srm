@@ -6,6 +6,6 @@
     <RootNamespace>Srm.PolicyEngine</RootNamespace>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="YamlDotNet" Version="15.1.2" />
+    <PackageReference Include="YamlDotNet" Version="18.1.2" />
   </ItemGroup>
 </Project>
